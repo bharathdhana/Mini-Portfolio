@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharath Kumar | Mini Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow glow-left" aria-hidden="true"></div>
+    <div class="background-glow glow-right" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <p class="brand">Mini Portfolio</p>
+        <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle menu">
+            Menu
+        </button>
+        <nav id="siteNav">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero reveal">
+            <div class="hero-layout">
+                <img src="images/profile.jpg" alt="profile" class="profile" />
+                <div class="hero-content">
+                    <p class="hero-kicker">Web Developer</p>
+                    <h1>Bharath Kumar</h1>
+                    <p>
+                        I build clean, useful interfaces and enjoy turning ideas into fast,
+                        human-friendly web experiences.
+                    </p>
+                    <a class="cta" href="#projects">View Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about reveal">
+            <h2>About Me</h2>
+            <p>
+                I am an enthusiastic developer and learner focused on
+                practical design, smooth interactions, and modern front-end tools.
+                My goal is to create products that are simple to use and enjoyable
+                to explore.
+            </p>
+        </section>
+
+        <section id="projects" class="projects reveal">
+            <div class="projects-header">
+                <h2>Projects</h2>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card" data-category="web">
+                    <h3>Weather Api</h3>
+                    <p>Simple API for fetching weather data from OpenWeatherMap.</p>
+                    <a class="cta" href="https://github.com/bharathdhana/Project-Weather_API" target="_blank" rel="noreferrer">Know More</a>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <h3>Poetry Webpage</h3>
+                    <p>Beautiful webpage for displaying and sharing poetry.</p>
+                    <a class="cta" href="https://github.com/bharathdhana/poetry-webpage" target="_blank" rel="noreferrer">Know More</a>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <h3>Tic Tac Toe</h3>
+                    <p>Classic Tic Tac Toe game built with HTML, CSS, and JavaScript.</p>
+                    <a class="cta" href="https://github.com/bharathdhana/Project-Tic-Tac-Toe" target="_blank" rel="noreferrer">Know More</a>
+                </article>
+
+                <article class="project-card" data-category="backend">
+                    <h3>Simple Library</h3>
+                    <p>A lightweight library for handling common JavaScript operations.</p>
+                    <a class="cta" href="https://github.com/bharathdhana/Project-Library" target="_blank" rel="noreferrer">Know More</a>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <h3>Rock Paper Scissor</h3>
+                    <p>Classic Rock Paper Scissor game built with HTML, CSS, and JavaScript.</p>
+                    <a class="cta" href="https://github.com/bharathdhana/rockpaperscissor" target="_blank" rel="noreferrer">Know More</a>
+                </article>
+
+                <article class="project-card" data-category="mobile">
+                    <h3>Odin Recipes</h3>
+                    <p>Recipe web app using HTML, CSS, and JavaScript</p>
+                    <a class="cta" href="https://github.com/bharathdhana/odin-recipes" target="_blank" rel="noreferrer">Know More</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact reveal">
+            <div class="contact-layout">
+                <img src="images/contact.jpg" alt="Contact illustration" class="contact-image">
+                <div class="contact-content">
+                    <h2>For Contact</h2>
+                    <div class="contact-links">
+                        <a href="https://github.com/bharathdhana" target="_blank" rel="noreferrer">
+                            <img src="images/github.png" alt="GitHub logo" class="contact-link-icon">
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com/in/bharathkumarjn" target="_blank" rel="noreferrer">
+                            <img src="images/linkedin.png" alt="LinkedIn logo" class="contact-link-icon">
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p id="yearText"></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
